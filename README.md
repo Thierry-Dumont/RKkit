@@ -10,6 +10,14 @@ With sage do:
 
 `sage -pip install RKkit`
 
+ or (at least if you installed sage with conda):
+ 
+ 
+ `conda activate sage`
+ 
+ `pip install RKkit`
+ 
+
 With passagemath:
 
 1- Install passagemath in a virtualenv
