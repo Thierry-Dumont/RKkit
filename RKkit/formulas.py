@@ -61,16 +61,16 @@ class RK4(RungeKutta):
 
 class SDIRK3(RungeKutta):
     def __init__(self):
-        g=AA((2+sqrt(3))/6)
+        g=AA((3+sqrt(3))/6)
         A=matrix(AA,[[g,0],[1-2*g,g]])
         B=vector([1/AA(2),1/AA(2)])
-        title= "Sdirk3 method"
+        title= "Sdirk3 method, order 3, 2 steps"
         super().__init__(A,B,title)
     
 
 class SDIRK5(RungeKutta):
     def __init__(self):
-        title="SDIRKmethod, order 5"
+        title="SDIRKmethod, order 4, 6 steps"
         # See Hairer and Wanner II, page 100.
         A=matrix(AA,5,5)
         gamm=1/AA(4)
